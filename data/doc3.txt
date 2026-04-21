@@ -1,0 +1,1 @@
+Hybrid retrieval combines keyword-based search (like BM25) with semantic vector search. BM25 is good for exact matches, vector search finds contextually similar documents. Combining both improves accuracy.

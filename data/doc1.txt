@@ -1,0 +1,3 @@
+Artificial Intelligence (AI) is the branch of computer science that aims to create machines that can perform tasks that typically require human intelligence. AI can be classified into narrow AI and general AI.
+
+Machine Learning (ML) is a subset of AI focused on building systems that learn from data to improve performance over time. Techniques include supervised, unsupervised, and reinforcement learning.

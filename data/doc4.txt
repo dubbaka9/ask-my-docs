@@ -1,0 +1,1 @@
+Cross-encoders can rerank retrieved documents by relevance, improving the quality of answers in RAG pipelines. Citations ensure answers reference the correct source.

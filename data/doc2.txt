@@ -1,0 +1,1 @@
+LangChain is a framework to build applications powered by LLMs. It provides utilities for document loading, text splitting, embedding generation, and connecting LLMs to structured workflows.
